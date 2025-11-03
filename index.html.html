@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portofolio - Melii</title>
+    <link rel="shortcut icon" href="Logo saya/logoooo.png" type="image/x-icon">
+    <link rel="stylesheet" href="pink.css">
+    <!-- Memuat Tailwind CSS untuk styling dasar yang cepat dan modern --><script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+</head>
+<body class="antialiased">
+
+    <!-- Wajib menggunakan HTML Semantik: <header> --><header class="bg-white shadow-md sticky top-0 z-10">
+        <div class="max-w-6xl mx-auto px-4 py-4 flex justify-between items-center">
+            <h1 class="text-2xl font-bold text-gray-800">Portofolio Mahasiswa IT</h1>
+            
+            <!-- Wajib menggunakan HTML Semantik: <nav> dan Menu navigasi wajib menggunakan Flexbox --><nav>
+                <ul>
+                    <li><a href="#home" class="text-gray-600 hover:text-pink-500 font-medium" onclick="showPage('home')">Home</a></li>
+                    <li><a href="#projects" class="text-gray-600 hover:text-pink-500 font-medium" onclick="showPage('projects')">Proyek</a></li>
+                    <li><a href="#contact" class="text-gray-600 hover:text-pink-500 font-medium" onclick="showPage('contact')">Kontak</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Wajib menggunakan HTML Semantik: <main> --><main id="main-content" class="max-w-6xl mx-auto px-4">
+        
+        <!-- ====================================================
+        HALAMAN 1: HOME (index.html simulation) 
+        ==================================================== --><!-- Wajib menggunakan HTML Semantik: <section> -->
+            <section id="home" class="page active">
+                <h2 class="text-3xl font-bold mb-6 text-gray-800">Tentang Saya</h2>
+
+            <div id="home-page-layout">
+                
+                <div id="hero-section" class="card relative">
+            
+                   
+                    <div class="flex flex-col md:flex-row items-start md:space-x-8 relative z-10">
+                        
+                        <div class="profile-pic-container">
+                            <!-- Wajib menyertakan gambar (<img>) - Foto profil --><img class="w-24 h-24 rounded-full object-cover border-4 border-white" 
+                                 src="Foto saya/Picsart_25-04-02_22-27-57-878~2.jpg" 
+                                 alt="Foto Profil saya">
+                        </div>
+
+                        <div>
+                            <p class="text-xl font-semibold mb-2">Halo, saya Mahasiswa IT!</p>
+                            <p class="mb-4">Saya adalah mahasiswa semester 3 di bidang Teknologi Informasi. Saya memiliki dasar kuat dalam Logika Pemrograman dan sedang mengeksplorasi pengembangan perangkat lunak dan analisis data. Bersemangat untuk menerapkan ilmu di proyek nyata.
+                            </p>
+                            <a href="#contact" onclick="showPage('contact')" class="btn btn-primary">Hubungi Saya</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Daftar Keterampilan (ditempatkan di area 'skills' pada grid) --><div id="skills-section" class="card">
+                    <h3 class="text-xl font-semibold mb-4 border-b pb-2">Keterampilan Teknis (Semester 3)</h3>
+                    <!-- Wajib menyertakan minimal satu daftar (<ul>) --><ul class="list-disc space-y-1 text-gray-600">
+                        <li>Bahasa Pemrograman: HTML, CSS,</li>
+                        <li>Algoritma & Struktur Data</li>
+                        <li>Basis Data: SQL (MySQL/PostgreSQL) - Konsep Normalisasi</li>
+                        <li>Jaringan Komputer (Dasar TCP/IP & Subnetting)</li>
+                        <li>Pengembangan Web Dasar (HTML Semantik, CSS)</li>
+                    </ul>
+                </div>
+                
+                <!-- Statistik Cepat (ditempatkan di area 'stats' pada grid) --><div id="stats-section" class="card">
+                    <h3 class="text-xl font-semibold mb-4 border-b pb-2">Statistik Cepat</h3>
+                    <div class="space-y-3">
+                        <!-- Disesuaikan menjadi 1.5 tahun studi --><p class="text-gray-700">Tahun Studi Aktif: <span class="font-bold text-pink-500">1.5</span></p>
+                        <!-- Disesuaikan menjadi proyek akademik --><p class="text-gray-700">Proyek Akademik: <span class="font-bold text-pink-500">5+</span></p>
+                        <!-- Disesuaikan menjadi fokus studi saat ini --><p class="text-gray-700">Fokus Studi: <span class="font-bold text-pink-500">Algoritma & Basis Data</span></p>
+                    </div>
+                </div>
+            </div>
+        </section>
+        
+        <!-- ====================================================
+        HALAMAN 2: PROYEK (projects.html simulation) - DISESUAIKAN UNTUK SEMESTER 3
+        ==================================================== --><section id="projects" class="page">
+            <h2 class="text-3xl font-bold mb-6 text-gray-800">Ringkasan Proyek Akademik</h2>
+            
+            <!-- GAMBAR AESTHETIC TAMBAHAN UNTUK DEKORASI PROYEK DENGAN ANIMASI --><div class="projects-banner-bg">
+                <!-- Ikon Bintang Animasi Kiri --><div class="banner-icon-animated left"></div>
+                <!-- Teks Pusat --><span class="relative z-20">Inspirasi dari Proyek-Proyek Saya</span>
+                <!-- Ikon Bintang Animasi Kanan --><div class="banner-icon-animated right"></div>
+            </div>
+
+            <div class="card overflow-x-auto">
+                <!-- Wajib menyertakan minimal satu tabel (<table>) --><table class="min-w-full divide-y divide-gray-200">
+                    <caption class="p-2 text-lg font-semibold text-left text-gray-900">
+                        Tabel Ringkasan Proyek dan Mata Kuliah Relevan
+                    </caption>
+                    <thead class="bg-gray-50">
+                        <tr>
+                            <th class="px-6 py-3 text-left text-xs font-medium text-gray-500 uppercase tracking-wider table-cell-sticker">Tahun/Semester</th>
+                            <th class="px-6 py-3 text-left text-xs font-medium text-gray-500 uppercase tracking-wider table-cell-sticker">Mata Kuliah/Proyek</th>
+                            <th class="px-6 py-3 text-left text-xs font-medium text-gray-500 uppercase tracking-wider table-cell-sticker">Peran/Fokus</th>
+                            <th class="px-6 py-3 text-left text-xs font-medium text-gray-500 uppercase tracking-wider table-cell-sticker">Konsep/Teknologi</th>
+                        </tr>
+                    </thead>
+                    <tbody class="bg-white divide-y divide-gray-200">
+                        <tr>
+                            <td class="px-6 py-4 whitespace-nowrap table-cell-sticker">Semester 3 (Terkini)</td>
+                            <td class="px-6 py-4 whitespace-nowrap table-cell-sticker">Desain Web</td>
+                            <td class="px-6 py-4 whitespace-nowrap table-cell-sticker">Perancang Dan Pembuatan Website</td>
+                            <td class="px-6 py-4 whitespace-nowrap table-cell-sticker">HTML, CSS, JavaScript, Responsive Design</td>
+                        </tr>
+                        <tr>
+                            <td class="px-6 py-4 whitespace-nowrap table-cell-sticker">Semester 2</td>
+                            <td class="px-6 py-4 whitespace-nowrap table-cell-sticker">Sistem Operasi</td>
+                            <td class="px-6 py-4 whitespace-nowrap table-cell-sticker">Pengelola dan Penguji Sistem Komputer</td>
+                            <td class="px-6 py-4 whitespace-nowrap table-cell-sticker">Manajemen Proses, Manajemen Memori, Sistem File, Multitasking, Linux/Unix, Command Line (CLI)</td>
+                        </tr>
+                        <tr>
+                            <td class="px-6 py-4 whitespace-nowrap table-cell-sticker">Semester 1</td>
+                            <td class="px-6 py-4 whitespace-nowrap table-cell-sticker">Pengantar Teknologi Informasi</td>
+                            <td class="px-6 py-4 whitespace-nowrap table-cell-sticker">Pengamat dan Pengguna Sistem Informasi</td>
+                            <td class="px-6 py-4 whitespace-nowrap table-cell-sticker">Dasar-Dasar Komputer, Hardware & Software, Sistem Operasi, Internet, Jaringan, Cloud, Keamanan Data</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+
+            <div class="mt-8">
+                <h3 class="text-xl font-semibold mb-4">Lihat Proyek di GitHub/Drive</h3>
+                <!-- Wajib menyertakan link navigasi (<a>) --><a href="https://github.com/mahasiswa-it" target="_blank" class="btn btn-primary">
+                    Kunjungi Repositori Proyek
+                </a>
+            </div>
+        </section>
+
+        <!-- ====================================================
+        HALAMAN 3: KONTAK (kontak.html simulation) 
+        ==================================================== --><section id="contact" class="page">
+            <h2 class="text-3xl font-bold mb-6 text-gray-800">Hubungi Saya</h2>
+            
+            <div class="card max-w-lg mx-auto">
+                
+                <!-- GAMBAR AESTHETIC TAMBAHAN UNTUK DEKORASI KONTAK --><div class="text-center mb-6">
+                    <img class="w-2/3 mx-auto object-cover rounded-xl shadow-md"
+                         src="love latar/2.png"
+                         onerror="this.onerror=null; this.src='https://placehold.co/600x400/f9a8d4/ffffff?text=Kontak+Aesthetic';"
+                         alt="Dekorasi pink aesthetic">
+                </div>
+                
+                <p class="mb-6 text-gray-600">
+                    Silakan isi formulir di bawah ini untuk mengirim pesan kepada saya. Saya terbuka untuk kesempatan magang atau kolaborasi proyek kampus.
+                </p>
+                <!-- Wajib ada Form inputan di salah satu Page atau halaman -->
+                 <form action="https://formspree.io/f/xpwonnqe" method="POST" class="space-y-4">
+    
+                    <label class="block font-semibold">💡 Nama Lengkap</label>
+                    <input type="text" name="name" placeholder="Masukkan Nama Anda" 
+                    class="w-full p-2 rounded-lg border border-pink-200 focus:ring-2 focus:ring-pink-400" required>
+    
+
+                    <label class="block font-semibold">📧 Alamat Email</label>
+                    <input type="email" name="_replyto" placeholder="Masukkan Email Anda"
+                    class="w-full p-2 rounded-lg border border-pink-200 focus:ring-2 focus:ring-pink-400" required>
+   
+   
+                    <label class="block font-semibold">💬 Pesan</label>
+                    <textarea name="message" rows="4" placeholder="Tulis pesan Anda di sini..."
+                    class="w-full p-2 rounded-lg border border-pink-200 focus:ring-2 focus:ring-pink-400" required></textarea>
+                    <button type="submit"
+                    class="bg-pink-400 text-white px-4 py-2 rounded-lg hover:bg-pink-500 transition">
+                    Kirim Pesan 💌
+                </button>
+            </form>    
+        </section>
+
+    </main>
+
+    <!-- Wajib menggunakan HTML Semantik: <footer> -->
+        
+        <footer class="bg-gray-800 text-white mt-12 py-6">
+            <div class="max-w-6xl mx-auto px-4 text-center">
+                <p class="footer-content">
+                    <span class="footer-sticker"></span>
+                    &copy; 2025 Portofolio Mahasiswa IT. Dibuat dengan <span class="text-red-300 mx-1">&hearts;</span> dan kode semantik.
+                    <span class="footer-sticker"></span>
+                </p>
+            </div>
+        </footer>
+
+    <script>
+        // Fungsi untuk menangani navigasi antar halaman
+        function showPage(pageId) {
+            // Ambil semua elemen section dengan class 'page'
+            const pages = document.querySelectorAll('.page');
+            
+            // Sembunyikan semua halaman
+            pages.forEach(page => {
+                page.classList.remove('active');
+            });
+
+            // Tampilkan halaman yang diminta
+            const activePage = document.getElementById(pageId);
+            if (activePage) {
+                activePage.classList.add('active');
+                // Panggil ulang animasi untuk elemen di halaman yang baru diaktifkan
+                // Ini penting karena display: none akan mereset animasi
+                activePage.querySelectorAll('h2, h3, .card').forEach(el => {
+                    el.style.animation = 'none'; // Hapus animasi sebelumnya
+                    el.offsetHeight; // Trigger reflow
+                    el.style.animation = ''; // Terapkan kembali animasi
+                });
+            }
+            
+            // Perbarui URL hash untuk navigasi
+            window.location.hash = pageId;
+        }
+
+        // Fungsi untuk menangani pengiriman formulir
+        function handleFormSubmit(event) {
+            event.preventDefault(); // Mencegah pengiriman formulir standar
+            const formMessage = document.getElementById('form-message');
+            const form = document.getElementById('contact-form');
+            
+            // Simulasikan pengiriman data
+            formMessage.classList.remove('hidden');
+            formMessage.classList.remove('text-red-500', 'text-green-500');
+            formMessage.classList.add('text-pink-500'); // Menggunakan warna pink untuk pesan sukses
+            formMessage.textContent = 'Terima kasih! Pesan Anda telah berhasil dikirim (simulasi).';
+            
+            // Reset formulir setelah 3 detik
+            setTimeout(() => {
+                form.reset();
+                formMessage.classList.add('hidden');
+            }, 3000);
+        }
+
+        // Tampilkan halaman yang sesuai saat dokumen dimuat berdasarkan URL hash
+        window.onload = function() {
+            const hash = window.location.hash.replace('#', '');
+            if (hash) {
+                showPage(hash);
+            } else {
+                showPage('home'); // Default ke halaman home
+            }
+        };
+    </script>
+</body>
+</html>
